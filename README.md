@@ -1,4 +1,4 @@
-# 🚀 Skylab Mountzilla: An Emmanuel A. Otchere extension of the Mountzilla origial DIY Harmonic Equatorial Mount
+# 🚀 Skylab Mountzilla: A Manny-take and extension of the origiunal Mountzilla DIY Harmonic Equatorial Mount
 *This project is started as a build-on the tall shoulders of a great piece of work done by those who are experienced in this field.*
 
 SkyLab Mountzilla started as a crazy idea to leverage DIY and increase access to astrophotography”*  
