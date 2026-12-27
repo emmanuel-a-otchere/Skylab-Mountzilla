@@ -1,12 +1,12 @@
-# 🚀 Mountzilla: DIY Harmonic Equatorial Mount
-*A mount so strong, NASA blocked me.*
+# 🚀 Skylab Mountzilla: An Emmanuel A. Otchere extension of the Mountzilla origial DIY Harmonic Equatorial Mount
+*This project is started as a build-on the tall shoulders of a great piece of work done by those who are experienced in this field.*
 
-Mountzilla started as a crazy idea: *“If my Pixel phone can capture galaxies standing still… what if it tracked the stars too?”*  
-That question cost me **450 JDs**, several weekends, and most of my desk space — but the result? A DIY harmonic equatorial mount so capable, it made NASA nervous.
+SkyLab Mountzilla started as a crazy idea to leverage DIY and increase access to astrophotography”*  
+The quest is part of my engineering mind, and several weekends, and most of my spare change. This is a DIY harmonic equatorial mount along with control system to levreage the capable Mountzilla and extend it.
 
-I built Mountzilla to prove you don’t need to sell a kidney for precision tracking. Harmonic drive mounts are normally *outrageously expensive*, so I set out to build one myself — cheap, powerful, and fully open-source.
+Skylab Mountzilla is to prove you don’t need expensive gear. 
 
-Inspired by amazing open projects like [AlkaidMount](https://github.com/alanzjl/AlkaidMount) and [DHEM](https://github.com/polvinc/DHEM), Mountzilla uses a harmonic drive, GT2 pulley system, and OnStepX firmware to deliver rock-solid accuracy and ridiculous payload capacity — all while being way too fun to build.
+Original project space [AlkaidMount](https://github.com/alanzjl/AlkaidMount) and [DHEM](https://github.com/polvinc/DHEM), Mountzilla uses a harmonic drive, GT2 pulley system, and OnStepX firmware to deliver rock-solid accuracy and ridiculous payload capacity — all while being way too fun to build.
 
 
 ---
